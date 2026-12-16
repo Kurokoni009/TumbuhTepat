@@ -1,0 +1,43 @@
+services:
+  plant-ai-service:
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile.ai
+    ports:
+      - "8001:8001"
+
+  plant-backend:
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile.backend
+    environment:
+      - AI_SERVICE_URL=http://plant-ai-service:8001/predict
+    depends_on:
+      - plant-ai-service
+    ports:
+      - "8000:8000"
+
+  plant-frontend:
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile.frontend
+    environment:
+      - BACKEND_URL=http://plant-backend:8000/analyze
+    depends_on:
+      - plant-backend
+    ports:
+      - "8501:8501"
+
+  prometheus:
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile.prometheus
+    ports:
+      - "9090:9090"
+
+  grafana:
+    image: grafana/grafana:11.2.2
+    ports:
+      - "3000:3000"
+    depends_on:
+      - prometheus

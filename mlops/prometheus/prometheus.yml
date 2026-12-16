@@ -1,0 +1,10 @@
+global:
+  scrape_interval: 5s
+
+scrape_configs:
+  - job_name: "plant-backend"
+    static_configs:
+      - targets: ["plant-backend:8000"]
+  - job_name: "plant-ai-service"
+    static_configs:
+      - targets: ["plant-ai-service:8001"]

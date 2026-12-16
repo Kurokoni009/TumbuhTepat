@@ -1,0 +1,7 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: tumbuhtepat-config
+data:
+  AI_SERVICE_URL: "http://plant-ai-service:8001/predict"
+  BACKEND_URL: "http://plant-backend:8000/analyze"
