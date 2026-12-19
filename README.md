@@ -33,28 +33,28 @@ Aplikasi memisahkan antarmuka, gateway/validasi, inferensi model, pencatatan eks
 ```text
 .
 ├── app/
-│   ├── ai-service/        # Layanan inferensi FastAPI + MobileNetV2
-│   ├── backend/           # API gateway FastAPI + rekomendasi penanganan
-│   └── frontend/          # Antarmuka web Streamlit
+│   ├── ai-service/       
+│   ├── backend/          
+│   └── frontend/         
 ├── docker/
 │   ├── Dockerfile.ai
 │   ├── Dockerfile.backend
 │   ├── Dockerfile.frontend
 │   ├── Dockerfile.prometheus
-│   └── compose.yaml       # Uji integrasi lokal & stack monitoring
+│   └── compose.yaml      
 ├── k8s/
-│   ├── configmap.yaml     # Konfigurasi URL antar-service (tumbuhtepat-config)
-│   ├── ai-service.yaml    # Deployment, Service, dan HPA plant-ai-service
-│   ├── backend.yaml       # Deployment & Service plant-backend
-│   ├── frontend.yaml      # Deployment & Service plant-frontend
-│   └── mlflow.yaml        # Deployment, Service, dan PVC mlflow-pvc
+│   ├── configmap.yaml    
+│   ├── ai-service.yaml    
+│   ├── backend.yaml       
+│   ├── frontend.yaml     
+│   └── mlflow.yaml      
 ├── mlops/
-│   └── prometheus/        # Konfigurasi scraping Prometheus
+│   └── prometheus/    
 ├── model/
-│   ├── artifacts/         # confusion_matrix.png
-│   └── verify_and_eval.py # Script evaluasi PlantVillage + logging MLflow
+│   ├── artifacts/       
+│   └── verify_and_eval.py
 ├── experiments/
-│   └── locustfile.py      # Script uji beban Locust
+│   └── locustfile.py 
 ├── docs/
 │   └── Laporan_Akhir_TumbuhTepat_AI.docx
 ├── Makefile
