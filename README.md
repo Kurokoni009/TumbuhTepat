@@ -2,7 +2,7 @@
 
 Sistem Deteksi Penyakit Daun dan Rekomendasi Penanganan Tanaman Berbasis Pretrained MobileNetV2 (Self-Hosted AI Service) dengan orkestrasi Docker, Kubernetes (Minikube), MLflow, Prometheus, dan Grafana.
 
-**Proyek Ujian Akhir Semester (UAS) — Sistem Operasi (Gasal 2026/2027)**  
+**Proyek Ujian Akhir Semester (UAS) - Sistem Operasi (Gasal 2026/2027)**  
 Program Studi S1 Kecerdasan Artifisial, FMIPA, Universitas Negeri Surabaya (UNESA)
 
 **Anggota Kelompok:**
